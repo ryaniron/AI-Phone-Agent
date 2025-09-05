@@ -1,0 +1,3 @@
+Load ce44a3cc-186f-45df-80b2-8fbe38098999, from Santa Clara, CA on 7th August 9:30 AM and dropoff at Dallas, TX on 8th August 10:30 AM.
+This load is to be picked by driver: FirstName- John LastName- Mike.
+This is a reefer load, requires a team driver, temperature of 53 should be maintained continuously.

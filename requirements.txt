@@ -1,0 +1,13 @@
+livekit-agents[openai,cartesia,silero,rime,google,deepgram]==1.1.5
+livekit-plugins-turn-detector~=1.1.4
+livekit-plugins-noise-cancellation~=0.2
+livekit~=1.0.3
+python-dotenv
+aiohttp
+twilio
+pydub
+asyncio
+openai
+apscheduler
+google-cloud-pubsub>=2.18.4
+redis>=4.5.0
